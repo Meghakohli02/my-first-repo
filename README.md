@@ -1,2 +1,2 @@
-# my-first-repo
-my first erpo
+## About
+   This is my first GitHub repository for Solana development.
